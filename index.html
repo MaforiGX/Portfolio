@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mafori | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<canvas id="stars-bg"></canvas>
+
+    <!-- Навигация -->
+
+    <header>
+
+        <div class="logo">
+            MAFORI
+        </div>
+
+  <nav>
+
+    <a href="#home">Home</a>
+
+    <a href="#about">About</a>
+
+    <a href="#portfolio">Portfolio</a>
+
+    <a href="#reviews">Reviews</a>
+
+    <a href="#contact">Contact</a>
+
+</nav>
+
+    </header>
+
+    <!-- Главный экран -->
+
+    <section id="home" class="hero">
+
+        <!-- Левая часть -->
+
+        <div class="hero-left">
+
+            <span>AFTER EFFECTS EDITOR</span>
+
+            <h1>Creative Video Editor
+                &
+                Motion Designer</h1>
+
+            <p>
+
+                Создаю современные эдиты,
+                Motion Design,
+                TikTok,
+                Shorts,
+                Reels
+                и другие проекты.
+
+            </p>
+
+            <div class="buttons">
+
+               <a href="#portfolio" class="btn">
+    Portfolio
+</a>
+
+<a href="#contact" class="btn outline">
+    Contact
+</a>
+
+            </div>
+
+        </div>
+
+        <!-- Правая часть -->
+
+        <div class="hero-right">
+
+    <div class="video-box">
+
+        <video autoplay muted loop playsinline>
+
+            <source src="assets/videos/kirito.mp4" type="video/mp4">
+
+        </video>
+
+    </div>
+
+</div>
+
+    </section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="about hidden-section">
+
+    <div class="about-title">
+
+        <span>ABOUT ME</span>
+
+        <h2>Who Am I?</h2>
+
+    </div>
+
+<div class="about-content">
+
+    <p>
+        Привет! Меня зовут <strong>Никита</strong>.
+        Я <strong>Video Editor</strong> и <strong>Motion Designer</strong> из Казахстана,
+        специализирующийся на создании эдитов, motion design и монтаже видео для социальных сетей.
+    </p>
+
+    <p>
+        Работаю в <strong>Adobe After Effects</strong>, уделяя особое внимание плавной анимации,
+        визуальным эффектам и современному стилю. Каждый новый проект помогает мне совершенствовать
+        навыки и находить новые творческие решения.
+    </p>
+
+    <p>
+        Сейчас я активно развиваю своё портфолио и всегда открыт для новых интересных проектов.
+    </p>
+
+</div>
+
+    </div>
+
+ <div class="stats">
+
+    <div class="stat-card">
+
+        <h3>Motion Design</h3>
+
+        <span>
+            Создание современных анимаций,
+            переходов и визуальных эффектов.
+        </span>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Video Editing</h3>
+
+        <span>
+            Монтаж роликов для TikTok,
+            Reels, Shorts и YouTube.
+        </span>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Software</h3>
+
+        <span>
+            Adobe After Effects, Premiere Pro
+        </span>
+
+    </div>
+
+    <div class="stat-card">
+
+        <h3>Always Learning</h3>
+
+        <span>
+            Постоянно изучаю новые техники
+            и совершенствую свои навыки.
+        </span>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+
+<section id="portfolio" class="portfolio hidden-section">
+
+    <div class="portfolio-title">
+
+        <span>PORTFOLIO</span>
+
+        <h2>Featured Projects</h2>
+
+        <p>
+            A selection of my edits and motion design projects.
+        </p>
+
+    </div>
+
+    <div class="portfolio-filter">
+
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="edit">Edits</button>
+        <button class="filter-btn" data-filter="motion">Motion Design</button>
+
+    </div>
+
+    <div class="portfolio-grid">
+
+        <!-- Edit 1 -->
+        <div class="project-card"
+
+            data-category="edit"
+
+data-video="assets/videos/edit1.mp4"
+
+data-title="Sonic 35 Annievery"
+
+data-author="Mafori"
+
+data-role="Editing"
+
+data-software="Adobe After Effects"
+
+data-date="07 July 2026"
+
+data-platform="TikTok"
+
+data-description="35 years of running fast. Happy Birthday, Sonic!💙 - Song: Endless Possibility"
+
+data-link="https://www.tiktok.com/@maforigx/video/7659675479812607254?is_from_webapp=1&sender_device=pc&web_id=7653832974765721095">
+
+            <video autoplay muted loop playsinline>
+
+                <source src="assets/videos/edit1.mp4" type="video/mp4">
+
+            </video>
+
+            <div class="project-info">
+
+                <h3>Edit #1</h3>
+
+                <span>Edit</span>
+
+            </div>
+
+        </div>
+
+        <!-- Edit 2 -->
+        <div class="project-card"
+
+data-category="edit"
+
+data-video="assets/videos/edit2.mp4"
+
+data-title="Supernatural Family Business"
+
+data-author="Mafori"
+
+data-role="Editing"
+
+data-software="Adobe After Effects"
+
+data-date="12 July 2026"
+
+data-platform="TikTok"
+
+data-description="Наше Семейное Дело - Song: If You Care (Slowed)"
+
+data-link=" https://www.tiktok.com/@maforigx/video/7661578025972124950?is_from_webapp=1&sender_device=pc&web_id=7653832974765721095 ">
+
+            <video autoplay muted loop playsinline>
+
+                <source src="assets/videos/edit2.mp4" type="video/mp4">
+
+            </video>
+
+            <div class="project-info">
+
+                <h3>Edit #2</h3>
+
+                <span>Edit</span>
+
+            </div>
+
+        </div>
+
+        <!-- Edit 3 -->
+        <div class="project-card"
+
+data-category="edit"
+
+data-video="assets/videos/edit3.mp4"
+
+data-title="Dean Winchester"
+
+data-author="Mafori"
+
+data-role="Editing"
+
+data-software="Adobe After Effects"
+
+data-date="14 July 2026"
+
+data-platform="TikTok"
+
+data-description="Dean Winchester - Song: Paparazzi (Dubstep)"
+
+data-link=" https://www.tiktok.com/@maforigx/video/7662281105470459138?is_from_webapp=1&sender_device=pc&web_id=7653832974765721095 ">
+
+            <video autoplay muted loop playsinline>
+
+                <source src="assets/videos/edit3.mp4" type="video/mp4">
+
+            </video>
+
+            <div class="project-info">
+
+                <h3>Dean Winchester</h3>
+
+                <span>Edit</span>
+
+            </div>
+
+        </div>
+
+        <!-- Motion -->
+        <div class="project-card"
+
+         data-category="motion"
+
+         data-video="assets/videos/motion1.mp4"
+
+         data-title="Roblox Video"
+
+         data-author="Lofrie"
+
+         data-role="Editing & Motion Design"
+
+         data-software="Adobe After Effects"
+
+         data-date="10 July 2026"
+
+         data-platform="TikTok"
+
+         data-description="Roblox Video created in Adobe After Effects."
+
+         data-link=" https://www.tiktok.com/@lofrie_official/video/7660904324872146190?is_from_webapp=1&sender_device=pc&web_id=7653832974765721095 ">
+
+    <video autoplay muted loop playsinline>
+
+        <source src="assets/videos/motion1.mp4" type="video/mp4">
+
+    </video>
+
+    <div class="project-info">
+
+        <h3>Roblox Video</h3>
+
+        <span>Motion Design</span>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- ================= REVIEWS ================= -->
+
+<section id="reviews" class="reviews hidden-section">
+
+    <div class="reviews-title">
+
+        <span>REVIEWS</span>
+
+        <h2>What People Say</h2>
+
+    </div>
+
+ <div class="review-card">
+
+    <div class="review-profile">
+
+        <img src="assets/image/Lofrie.jpeg" alt="Lofrie">
+
+        <div>
+
+            <h3>Lofrie</h3>
+
+            <span>Friend & Content Creator</span>
+
+        </div>
+
+    </div>
+
+    <div class="review-stars">
+        ★★★★★
+    </div>
+
+    <p class="review-text">
+        "nice job, этот парень знает свое дело, 
+        быстро и качественно выполнил задачу, 
+        10/10 респект"
+    </p>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact hidden-section">
+
+    <div class="contact-title">
+
+        <span>CONTACT</span>
+
+        <h2>Let's Work Together</h2>
+
+        <p>
+            Feel free to contact me through any platform below.
+        </p>
+
+    </div>
+
+    <div class="contact-container">
+
+        <!-- Левая колонка -->
+
+        <div class="contact-left">
+
+            <div class="contact-item">
+
+                <h3>
+                    <i class="fa-brands fa-telegram"></i>
+                    Telegram
+                </h3>
+
+                <a href="https://t.me/maforigx" target="_blank">
+                    @maforigx
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <h3>
+                    <i class="fa-brands fa-tiktok"></i>
+                    TikTok
+                </h3>
+
+                <a href="https://www.tiktok.com/@maforigx" target="_blank">
+                    @maforigx
+                </a>
+
+            </div>
+
+            <div class="contact-item">
+
+                <h3>
+                    <i class="fa-brands fa-discord"></i>
+                    Discord
+                </h3>
+
+                <p>mafori</p>
+
+            </div>
+
+        </div>
+
+        <!-- Правая колонка -->
+
+        <div class="contact-right">
+
+            <img src="assets/image/TelegramQR.jpg" alt="Telegram QR">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    © 2026 MAFORI. All Rights Reserved.
+
+</footer>
+
+<!-- ================= MODAL ================= -->
+
+<div class="modal" id="projectModal">
+
+    <div class="modal-content">
+
+    <span class="close">&times;</span>
+
+    <video id="modalVideo" controls></video>
+
+    <div class="modal-info">
+
+        <span class="modal-category" id="modalCategory"></span>
+
+        <h2 id="modalTitle"></h2>
+
+        <div class="modal-line"></div>
+
+        <p><strong>👤 Author:</strong> <span id="modalAuthor"></span></p>
+
+        <p><strong>🎬 My Role:</strong> <span id="modalRole"></span></p>
+
+        <p><strong>🛠 Software:</strong> <span id="modalSoftware"></span></p>
+
+        <p><strong>📅 Published:</strong> <span id="modalDate"></span></p>
+
+        <p><strong>📺 Platform:</strong> <span id="modalPlatform"></span></p>
+
+        <div class="modal-line"></div>
+
+        <p id="modalDescription"></p>
+
+        <a id="modalLink" class="watch-btn" href="#" target="_blank">
+            Watch Original →
+        </a>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
