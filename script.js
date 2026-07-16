@@ -12,44 +12,85 @@ window.addEventListener("resize", resize);
 
 const stars = [];
 
-for (let i = 0; i < 200; i++) {
+for (let i = 0; i < 220; i++) {
 
     stars.push({
 
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
-        r: Math.random() * 2,
-        speed: Math.random() * 0.3 + 0.1
+
+        r: Math.random() * 2.5 + 0.3,
+
+        speed: Math.random() * 0.25 + 0.08,
+
+        alpha: Math.random(),
+
+        alphaSpeed: Math.random() * 0.02 + 0.005,
+
+        depth: Math.random() * 2 + 1
 
     });
 
 }
 
-function animate() {
+let mouseX = 0;
+let mouseY = 0;
+
+window.addEventListener("mousemove",(e)=>{
+
+    mouseX = (e.clientX - canvas.width/2) * 0.02;
+    mouseY = (e.clientY - canvas.height/2) * 0.02;
+
+});
+
+function animate(){
 
     ctx.clearRect(0,0,canvas.width,canvas.height);
 
-    ctx.fillStyle="white";
-
     stars.forEach(star=>{
+
+        star.alpha += star.alphaSpeed;
+
+        if(star.alpha >= 1 || star.alpha <= 0){
+
+            star.alphaSpeed *= -1;
+
+        }
+
+        ctx.globalAlpha = star.alpha;
 
         ctx.beginPath();
 
-        ctx.arc(star.x,star.y,star.r,0,Math.PI*2);
+        ctx.arc(
+
+            star.x + mouseX / star.depth,
+
+            star.y + mouseY / star.depth,
+
+            star.r,
+
+            0,
+
+            Math.PI*2
+
+        );
+
+        ctx.fillStyle="white";
 
         ctx.fill();
 
-        star.y+=star.speed;
+        star.y += star.speed;
 
-        if(star.y>canvas.height){
+        if(star.y > canvas.height){
 
-            star.y=0;
-
-            star.x=Math.random()*canvas.width;
+            star.y = -5;
+            star.x = Math.random()*canvas.width;
 
         }
 
     });
+
+    ctx.globalAlpha = 1;
 
     requestAnimationFrame(animate);
 
